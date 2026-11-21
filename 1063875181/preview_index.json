@@ -1,7 +1,7 @@
 {
   "qq_number": "3855218473",
   "group_number": "1063875181",
-  "updated_at": "2026-11-04T14:27:31+00:00",
+  "updated_at": "2026-11-21T15:10:16+00:00",
   "skins": [
     {
       "name": "栖の夏日池影",
@@ -58,6 +58,12 @@
       "file": "蓮根粉の季節.bds",
       "thumb": "蓮根粉の季節.bds_py_26_light_thumb.png",
       "full": "蓮根粉の季節.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "栖の눈나라 열차",
+      "file": "눈나라열차.bds",
+      "thumb": "눈나라열차.bds_py_26_light_thumb.png",
+      "full": "눈나라열차.bds_py_26_light_thumb.png"
     }
   ]
 }
