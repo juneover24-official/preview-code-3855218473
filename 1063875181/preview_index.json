@@ -1,7 +1,7 @@
 {
   "qq_number": "3855218473",
   "group_number": "1063875181",
-  "updated_at": "2026-11-21T15:11:36+00:00",
+  "updated_at": "2026-12-15T10:19:06+00:00",
   "skins": [
     {
       "name": "栖の夏日池影",
@@ -70,6 +70,12 @@
       "file": "눈나라열차.bdi",
       "thumb": "눈나라열차.bdi_py_26_light_thumb.png",
       "full": "눈나라열차.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "栖の未尽芭乐梦",
+      "file": "未尽芭乐梦.bds",
+      "thumb": "未尽芭乐梦.bds_py_26_light_thumb.png",
+      "full": "未尽芭乐梦.bds_py_26_light_thumb.png"
     }
   ]
 }
